@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">BioToolsKit — Open Bioinformatics Toolkit</title>
+  <desc id="desc">Open-source tools and reproducible workflows for computational biology.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FCF8"/><stop offset="1" stop-color="#EAF5EC"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#164D3B"/><stop offset="1" stop-color="#67A94E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="240" fill="#D8EED9" opacity=".65"/>
+  <circle cx="40" cy="620" r="260" fill="#DDEFE0" opacity=".8"/>
+  <g opacity=".15" fill="none" stroke="#3A8656" stroke-width="3">
+    <path d="M965 0 C1120 110 920 220 1090 335 S1050 520 1190 630"/>
+    <path d="M1115 0 C960 110 1160 220 990 335 S1030 520 890 630"/>
+    <path d="M1000 72 L1080 72 M980 168 L1100 168 M985 265 L1095 265 M965 365 L1115 365 M940 470 L1140 470"/>
+  </g>
+  <g transform="translate(86 112)">
+    <rect width="118" height="118" rx="28" fill="#F0F7F1"/>
+    <path d="M35 18 C88 35 30 83 83 100" fill="none" stroke="#164D3B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M83 18 C30 35 88 83 35 100" fill="none" stroke="#67A94E" stroke-width="10" stroke-linecap="round"/>
+    <g stroke="#2F7D50" stroke-width="5" stroke-linecap="round"><path d="M48 25 L70 25"/><path d="M38 44 L80 44"/><path d="M38 74 L80 74"/><path d="M48 93 L70 93"/></g>
+    <path d="M77 68 C86 51 104 51 108 53 C105 70 93 82 78 83Z" fill="#8BC65A"/>
+  </g>
+  <text x="240" y="187" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="760" letter-spacing="-3" fill="#163E34">BioTools<tspan fill="#5E9F49">Kit</tspan></text>
+  <text x="245" y="235" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="650" letter-spacing="6" fill="#527064">OPEN BIOINFORMATICS TOOLKIT</text>
+  <text x="90" y="350" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="700" fill="#183E34">Open tools. Reproducible science.</text>
+  <text x="92" y="405" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" fill="#426457">Practical software and workflows for computational biology.</text>
+  <g transform="translate(90 480)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="650">
+    <rect width="245" height="58" rx="18" fill="#164D3B"/><text x="122" y="36" text-anchor="middle" fill="#FFFFFF">OPEN SOURCE</text>
+    <rect x="265" width="245" height="58" rx="18" fill="#E0F0E2" stroke="#B8D9BE"/><text x="387" y="36" text-anchor="middle" fill="#245B43">BIOINFORMATICS</text>
+    <rect x="530" width="245" height="58" rx="18" fill="#E0F0E2" stroke="#B8D9BE"/><text x="652" y="36" text-anchor="middle" fill="#245B43">REPRODUCIBLE</text>
+  </g>
+</svg>
