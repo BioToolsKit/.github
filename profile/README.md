@@ -2,26 +2,22 @@
 
 **Open tools. Reproducible science.**
 
-BioToolsKit is an open-source initiative for practical computational biology software, workflows, and web tools.
+Open-source tools and reproducible workflows for computational biology.
 
 ## Explore
 
 | Area | Focus | Status |
 |---|---|---|
-| Molecular Docking | Structure preparation, docking, pose analysis | **In development** |
-| Genome Analysis | QC, assembly, annotation | Planned |
+| Molecular Docking | Structure preparation, docking and pose analysis | **In development** |
+| Genome Analysis | QC, assembly and annotation | Planned |
 | RNA-seq | Transcriptomics workflows | Planned |
-| Comparative Genomics | ANI, orthology, pangenomes | Planned |
+| Comparative Genomics | ANI, orthology and pangenomes | Planned |
 | Phylogenetics | Alignments and evolutionary trees | Planned |
 | Protein Analysis | Sequence and structure tools | Planned |
 | Metabolomics | Feature and pathway analysis | Planned |
 
-## Principles
+**Principles:** Reproducible · Transparent · Tested · Accessible · Modular
 
-**Reproducible · Transparent · Tested · Accessible · Modular**
-
-Each project will document its methods, software versions, parameters, limitations, and licensing.
-
-[Explore repositories](https://github.com/orgs/BioToolsKit/repositories) · [Brand assets](https://github.com/BioToolsKit/.github/tree/main/assets) · [Contribute](https://github.com/BioToolsKit/.github/issues)
+[Repositories](https://github.com/orgs/BioToolsKit/repositories) · [Brand assets](https://github.com/BioToolsKit/.github/tree/main/assets) · [Contribute](https://github.com/BioToolsKit/.github/issues)
 
 *BioToolsKit tools support research and education; results require appropriate scientific interpretation and validation.*
