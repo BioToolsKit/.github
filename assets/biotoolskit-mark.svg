@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">BioToolsKit mark</title>
+  <desc id="desc">A green DNA helix with molecular nodes and a leaf.</desc>
+  <rect x="4" y="4" width="152" height="152" rx="34" fill="#F0F7F1"/>
+  <path d="M47 24 C118 47 42 112 113 136" fill="none" stroke="#164D3B" stroke-width="13" stroke-linecap="round"/>
+  <path d="M113 24 C42 47 118 112 47 136" fill="none" stroke="#67A94E" stroke-width="13" stroke-linecap="round"/>
+  <g stroke="#2F7D50" stroke-width="7" stroke-linecap="round">
+    <path d="M64 34 L96 34"/><path d="M51 58 L109 58"/><path d="M50 102 L110 102"/><path d="M64 126 L96 126"/>
+  </g>
+  <path d="M102 92 C113 67 136 68 141 70 C137 94 121 109 102 110 C99 103 99 98 102 92Z" fill="#8BC65A"/>
+  <path d="M104 106 C115 94 124 87 137 77" fill="none" stroke="#2F7D50" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="28" cy="76" r="8" fill="#67A94E"/>
+  <circle cx="132" cy="42" r="6" fill="#164D3B"/>
+</svg>
