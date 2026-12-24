@@ -1,34 +1,27 @@
-# BioToolsKit brand basics
+# BioToolsKit brand guide
 
-## Brand
-- Name: BioToolsKit
-- Descriptor: Open Bioinformatics Toolkit
-- Tagline: Open tools. Reproducible science.
+**Tagline:** Open tools. Reproducible science.
+
+## Official mark
+The DNA–molecule–leaf emblem is based on the original artwork supplied for BioToolsKit. Use the supplied mark consistently; do not substitute unrelated icons.
 
 ## Colors
-| Token | Hex | Use |
-|---|---|---|
-| Forest | #164D3B | Primary brand, headings, buttons |
-| Deep green | #163E34 | Wordmark and text |
-| Leaf | #67A94E | Accent |
-| Lime | #8BC65A | Highlights |
-| Pale mint | #F0F7F1 | Soft backgrounds |
-| Canvas | #F8FCF8 | Main background |
-| Body | #426457 | Secondary text |
+- Forest: `#0C4733`
+- Deep green: `#164D3B`
+- Leaf: `#237D37`
+- Light leaf: `#69AB46`
+- Pale mint: `#F0F7F1`
+- Canvas: `#F8FCF8`
+- Body text: `#426457`
 
 ## Typography
-- Primary: Inter
-- Fallback: Segoe UI, Arial, sans-serif
-- Headings: 650–750 weight
-- Body: 400–500 weight
+Inter; fallbacks: Segoe UI, Arial, sans-serif.
 
 ## Assets
-- `assets/biotoolskit-mark.svg`: square mark / avatar source
-- `assets/biotoolskit-logo.svg`: horizontal logo
-- `assets/biotoolskit-favicon.svg`: favicon
-- `assets/biotoolskit-social-preview.svg`: social preview source
+- `assets/biotoolskit-mark.svg` — original emblem
+- `assets/biotoolskit-logo.svg` — horizontal wordmark
+- `assets/biotoolskit-favicon.svg` — browser icon
+- `assets/biotoolskit-social-preview.svg` — social preview artwork
 
-Use the SVG files on websites and in documentation. For GitHub's organization avatar or social preview upload, export the relevant SVG to PNG first if the GitHub upload form does not accept SVG.
-
-## Visual style
-Use white and pale-mint surfaces, forest-green headings, leaf-green accents, generous spacing, subtle borders, and restrained scientific imagery. Keep interfaces readable and avoid decorative gradients behind long text.
+## Style
+White and pale-mint surfaces, forest-green headings, leaf-green accents, subtle borders, generous spacing, and restrained scientific imagery.
